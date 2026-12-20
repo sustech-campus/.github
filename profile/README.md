@@ -28,6 +28,15 @@ Choose from **40 viewpoints** and pilot a virtual drone in your browser. See the
 
 从 **40 个机位**中任选一处，用键盘或手机摇杆自由飞行。切换清晨到夜晚的五个时段，再把喜欢的视角分享给朋友。
 
+## Contribute · 参与项目
+
+<a href="https://github.com/sustech-campus/.github/blob/main/CONTRIBUTING.md">Contribution guide</a> · <a href="https://github.com/sustech-campus/.github/blob/main/CONTRIBUTING.zh-CN.md">中文贡献指南</a>
+
+| Where to start · 反馈入口 | What to share · 建议提供 |
+| --- | --- |
+| [Report a viewer issue · 反馈网页问题](https://github.com/sustech-campus/sustech-campus-walk/issues) | Steps, device and browser · 操作步骤、设备和浏览器 |
+| [Suggest a campus correction · 纠正校园模型](https://github.com/sustech-campus/sustech-campus-studio/issues) | A shared view and what looks different · 分享机位链接，描述与实景的差异 |
+
 ---
 
 <p align="center">
